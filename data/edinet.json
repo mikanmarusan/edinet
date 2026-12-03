@@ -30882,8 +30882,8 @@
     "cash": 1483000000.0,
     "issuedDate": "2026-08-06",
     "retrievedDate": "2026-08-07",
-    "isDelisted": false,
-    "delistedDate": null
+    "isDelisted": true,
+    "delistedDate": "2026-12-03"
   },
   {
     "secCode": "3546",
@@ -43589,8 +43589,8 @@
     "cash": 1178521000.0,
     "issuedDate": "2026-03-24",
     "retrievedDate": "2026-06-30",
-    "isDelisted": false,
-    "delistedDate": null
+    "isDelisted": true,
+    "delistedDate": "2026-12-03"
   },
   {
     "secCode": "4179",
@@ -72631,8 +72631,8 @@
     "cash": 1786182000.0,
     "issuedDate": "2026-08-27",
     "retrievedDate": "2026-08-28",
-    "isDelisted": false,
-    "delistedDate": null
+    "isDelisted": true,
+    "delistedDate": "2026-12-03"
   },
   {
     "secCode": "6045",
@@ -101928,8 +101928,8 @@
     "cash": 9078630000.0,
     "issuedDate": "2026-06-24",
     "retrievedDate": "2026-07-01",
-    "isDelisted": false,
-    "delistedDate": null
+    "isDelisted": true,
+    "delistedDate": "2026-12-03"
   },
   {
     "secCode": "7524",
